@@ -1,0 +1,38 @@
+{
+  "holdings": [
+    {
+      "type": "stock",
+      "code": "600519",
+      "name": "贵州茅台",
+      "shares": 100,
+      "cost": 1800
+    },
+    {
+      "type": "stock",
+      "code": "000858",
+      "name": "五粮液",
+      "shares": 200,
+      "cost": 150
+    },
+    {
+      "type": "fund",
+      "code": "510300",
+      "name": "沪深300ETF",
+      "shares": 1000,
+      "cost": 4.5
+    },
+    {
+      "type": "fund",
+      "code": "511010",
+      "name": "国债ETF",
+      "shares": 500,
+      "cost": 100
+    },
+    {
+      "type": "cash",
+      "amount": 50000
+    }
+  ],
+  "investment_horizon": "long",
+  "risk_tolerance": "moderate"
+}

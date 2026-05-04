@@ -1,0 +1,9 @@
+{
+  "investable_amount": 1000000,
+  "investment_horizon": "long",
+  "risk_tolerance": "moderate",
+  "return_target": 8,
+  "liquidity_needs": "low",
+  "current_age": 35,
+  "financial_goals": ["退休储备", "子女教育", "财富增值"]
+}
